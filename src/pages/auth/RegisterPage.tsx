@@ -61,7 +61,7 @@ export const RegisterPage: React.FC = () => {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-slate-50 px-4 py-10 dark:bg-slate-950">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-slate-50 px-4 py-10 dark:bg-slate-950">
       <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-xl dark:border-slate-800 dark:bg-slate-900">
         <div className="mb-6 flex flex-col items-center text-center">
           <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-md">
@@ -199,6 +199,9 @@ export const RegisterPage: React.FC = () => {
           </>
         )}
       </div>
+      <p className="mt-6 text-center text-xs text-slate-500 dark:text-slate-400">
+        Made by <span className="font-medium text-slate-700 dark:text-slate-200">Krishna Keswani</span>
+      </p>
     </div>
   );
 };
